@@ -5,6 +5,6 @@
 1. [Implementación en OpenPLC](https://github.com/lsofia20/auto-workshop-4/wiki/Implementaci%C3%B3n-en-OpenPLC)
 
 # Introducción
-En esta wiki se detallara el procedimiento seguido para la creación del Workshop 4, perteneciente al curso de Automatización y Control de Procesos. El propósito principal de este taller fue diseñar en el software **CODESYS** una interfaz hombre-máquina (HMI) para emular el proceso dado por el profesor, y posteriormente validar esta solución en **OpenPLC** mediante la utilización de hardware seleccionado por nosotros.
+En esta wiki se abordará la información concerniente al proceso que se automatizará y controlará, así como las etapas de diseño, desarrollo, implementación y simulación utilizando *CODESYS*. Posteriormente, se llevará a cabo la validación del funcionamiento del proceso mediante el uso de OpenPLC y un microcontrolador Arduino Uno, que actuará como el PLC del circuito.
 
-La elaboración de este taller estuvo a cargo de Alejandro Buelvas Garcia y Laura Sofia Nuñez Rincon.
+Este taller fue elaborado por Alejandro Buelvas García y Laura Sofía Núñez Rincón.
