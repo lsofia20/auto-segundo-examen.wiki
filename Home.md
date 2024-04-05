@@ -5,6 +5,6 @@
 1. [Implementación en OpenPLC](https://github.com/lsofia20/auto-workshop-4/wiki/Implementaci%C3%B3n-en-OpenPLC)
 
 # Introducción
-En esta wiki se abordará la información concerniente al proceso que se automatizará y controlará, así como las etapas de diseño, desarrollo, implementación y simulación utilizando *CODESYS*. Posteriormente, se llevará a cabo la validación del funcionamiento del proceso mediante el uso de OpenPLC y un microcontrolador Arduino Uno, que actuará como el PLC del circuito.
+En esta wiki se abordará la información concerniente al proceso que se automatizará y controlará, así como las etapas de diseño, desarrollo, implementación y simulación utilizando **CODESYS**. Posteriormente, se llevará a cabo la validación del funcionamiento del proceso mediante el uso de **OpenPLC** y un microcontrolador Arduino Uno, que actuará como el PLC del circuito.
 
 Este taller fue elaborado por Alejandro Buelvas García y Laura Sofía Núñez Rincón.
