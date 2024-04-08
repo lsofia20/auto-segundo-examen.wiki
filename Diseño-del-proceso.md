@@ -23,4 +23,9 @@ Con base a lo expuesto anteriormente, se buscara implementar un sistema en el cu
 
 # Diseño de la solución
 
-Hola
+Una vez comprendimos el funcionamiento de estos sistemas, diseñamos esquemas para las máquinas correspondientes, lo que resultó en el siguiente boceto, representado en la Figura 3. Decidimos emplear dos servomotores: uno para desplazar un engranaje mediante un tornillo sin fin vertical, el cual a su vez movería un rodillo encargado de impulsar la cinta transportadora cada vez que se activara el servomotor; y otro servomotor para girar directamente un rodillo, que enrollaría el papel de la cinta, acercando las etiquetas a las cajas y exponiéndolas para su recolección. Además, como se mencionó en la fase de revisión de trabajos previos, se instalaría una brocha fija para presionar el adhesivo de la etiqueta una vez adherida a la caja, garantizando una fijación adecuada. Respecto al funcionamiento, el motor de la cinta permanecería encendido continuamente, mientras que el motor del rodillo se activaría solo al pasar la caja por un sensor de movimiento o infrarrojo. Este diseño resulta simple pero eficaz.
+
+<div align="center">
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/a3a85ada6ffb13b663a4433a8bc93ae2404a9bf1/media/dise%C3%B1o/1.png" width="300"/>
+  <p>Figura 3. Boceto inicial del diseño para el prototipo funcional.</p>
+</div>
