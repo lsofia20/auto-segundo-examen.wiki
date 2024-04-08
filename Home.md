@@ -14,10 +14,10 @@ Este taller fue elaborado por Alejandro Buelvas García y Laura Sofía Núñez R
 # Introducción
 El propósito de este proyecto es automatizar los procedimientos en la empresa Lácteos Chía S.A., dedicada a la elaboración de productos lácteos. Con el fin de mejorar la eficiencia y la competitividad en el mercado, se busca automatizar el proceso de etiquetado y codificación de las cajas. Actualmente, este proceso se lleva a cabo de manera manual, en el cual un operario recibe las cajas y las coloca en una cinta transportadora, tal como se puede ver en la Figura 1. Luego, otro operario retira una etiqueta del rollo correspondiente y la adhiere en la parte superior de la caja, tal como se ve en la Figura 2. Acto seguido, activa manualmente la cinta al concluir cada ciclo de etiquetado y codificación para proceder con su envío a producción. 
 
-<p align="center">
+<div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/1.png" width="200"/>
-Figura 1.(a) Banda transportadoradelproceso de empaquetamientode productos (Tomada de Alcacia Technologies(2023).Disponible en: https://acaciatec.com/como-mejorar-etiquetado-productos-almacen/). 
-</p>
+  <p>Figura 1. Banda transportadora del proceso de empaquetamiento de productos (Tomada de <a href="https://acaciatec.com/como-mejorar-etiquetado-productos-almacen">https://acaciatec.com/como-mejorar-etiquetado-productos-almacen</a>).</p>
+</div>
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/2.png" width="200"/>
