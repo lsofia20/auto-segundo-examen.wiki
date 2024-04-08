@@ -16,11 +16,12 @@ El propósito de este proyecto es automatizar los procedimientos en la empresa L
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/1.png" width="200"/>
-  <p>Figura 1. Banda transportadora del proceso de empaquetamiento de productos (Tomada de <a href="https://acaciatec.com/como-mejorar-etiquetado-productos-almacen">https://acaciatec.com/como-mejorar-etiquetado-productos-almacen</a>).</p>
+  <p>Figura 1. Banda transportadora del proceso de empaquetamiento de productos. Tomada de <a href="https://acaciatec.com/como-mejorar-etiquetado-productos-almacen">https://acaciatec.com/como-mejorar-etiquetado-productos-almacen"</a>.</p>
 </div>
 
-<p align="center">
-  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/2.png" width="200"/>
-</p>
+<div align="center">
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/1.png" width="200"/>
+  <p>Figura 2. Etiquetamiento y codificación de las cajas. Tomada de <a href="https://www.noegasystems.com/blog/logistica/etiquetado-y-codificacion-de-las-mercancias-en-el-almacen"</a>.</p>
+</div>
 
 Teniendo en cuenta lo anterior, el enfoque del proyecto se centra en automatizar el proceso desde que la caja llega a la cinta transportadora hasta que sale con una etiqueta pegada en su parte superior. Se utilizará un prototipo rápido funcional que incluirá un microcontrolador Arduino Uno que actuara como un PLC, LEDs, servomotores, y una protoboard.
