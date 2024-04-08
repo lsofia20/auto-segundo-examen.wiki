@@ -12,6 +12,10 @@ En esta wiki se abordará la información correspondiente al proceso que se auto
 Este taller fue elaborado por Alejandro Buelvas García y Laura Sofía Núñez Rincón para el curso de Automatización y Control de Procesos de la Universidad de La Sabana.
 
 # Introducción
-El propósito de este proyecto es automatizar los procedimientos en la empresa Lácteos Chía S.A., dedicada a la elaboración de productos lácteos. Con el fin de mejorar la eficiencia y la competitividad en el mercado, se busca automatizar el proceso de etiquetado y codificación de las cajas. Actualmente, este proceso se lleva a cabo de manera manual, en el cual un operario recibe las cajas y las coloca en una cinta transportadora. Luego, otro operario retira una etiqueta del rollo correspondiente y la adhiere en la parte superior de la caja. Acto seguido, activa manualmente la cinta al concluir cada ciclo de etiquetado y codificación para proceder con su envío a producción. 
+El propósito de este proyecto es automatizar los procedimientos en la empresa Lácteos Chía S.A., dedicada a la elaboración de productos lácteos. Con el fin de mejorar la eficiencia y la competitividad en el mercado, se busca automatizar el proceso de etiquetado y codificación de las cajas. Actualmente, este proceso se lleva a cabo de manera manual, en el cual un operario recibe las cajas y las coloca en una cinta transportadora, tal como se puede ver en la Figura 1. Luego, otro operario retira una etiqueta del rollo correspondiente y la adhiere en la parte superior de la caja, tal como se ve en la Figura 2. Acto seguido, activa manualmente la cinta al concluir cada ciclo de etiquetado y codificación para proceder con su envío a producción. 
+
+![Figura 1](https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/1.png)
+![Figura 2](https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/2.png)
+
 
 Teniendo en cuenta lo anterior, el enfoque del proyecto se centra en automatizar el proceso desde que la caja llega a la cinta transportadora hasta que sale con una etiqueta pegada en su parte superior. Se utilizará un prototipo rápido funcional que incluirá un microcontrolador Arduino Uno que actuara como un PLC, LEDs, servomotores, y una protoboard.
