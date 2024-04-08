@@ -1,6 +1,6 @@
 # Tabla de contenido
 1. [Revisión de trabajos similares](#resumen)
-1. [Diseño de la solución](#introduccion)
+1. [Diseño de la solución](#Diseño-del-proceso)
 
 ***
 
