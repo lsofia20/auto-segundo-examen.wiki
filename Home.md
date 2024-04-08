@@ -16,12 +16,12 @@ El propósito de este proyecto es automatizar los procedimientos en la empresa L
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/1.png" width="400"/>
-  <p>Figura 1. Banda transportadora del proceso de empaquetamiento de productos. Tomada de <a href="https://acaciatec.com/como-mejorar-etiquetado-productos-almacen">https://acaciatec.com/como-mejorar-etiquetado-productos-almacen"</a>.</p>
+  <p>Figura 1. Banda transportadora del proceso de empaquetamiento de productos. Tomada de <a href="https://acaciatec.com/como-mejorar-etiquetado-productos-almacen">Alcacia Technologies</a>.</p>
 </div>
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/2.png" width="400"/>
-  <p>Figura 2. Etiquetamiento y codificación de las cajas. Tomada de <a href="https://www.noegasystems.com/blog/logistica/etiquetado-y-codificacion-de-las-mercancias-en-el-almacen">https://www.noegasystems.com/blog/logistica/etiquetado-y-codificacion-de-las-mercancias-en-el-almacen</a>.</p>
+  <p>Figura 2. Etiquetamiento y codificación de las cajas. Tomada de <a href="https://www.noegasystems.com/blog/logistica/etiquetado-y-codificacion-de-las-mercancias-en-el-almacen">Noega Systems</a>.</p>
 </div>
 
 
