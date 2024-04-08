@@ -1,3 +1,9 @@
+# Tabla de contenido
+1. [Revisión de trabajos similares](#resumen)
+1. [Diseño de la solución](#introduccion)
+
+***
+
 # Revisión de trabajos similares
 
 Para diseñar este proyecto, resultó fundamental comprender el proceso en detalle, lo que nos condujo a investigar diversos métodos utilizados en industrias similares. Inicialmente, consideramos la viabilidad de emplear un pistón neumático para sellar la caja al detectar su paso, conocido como líneas de etiquetado por presión, tal como se puede ver en el Video 1. Sin embargo, esta opción resultó inviable debido al requisito específico de utilizar una etiqueta, no solo para codificación. Además, el uso de un pistón planteaba desafíos adicionales en términos de aprendizaje y costos, ya que estos dispositivos suelen ser costosos y están diseñados principalmente para aplicaciones industriales, lo que los hace menos adecuados para el prototipado.
