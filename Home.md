@@ -16,6 +16,7 @@ El propósito de este proyecto es automatizar los procedimientos en la empresa L
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/cb56b5ee9792f6e80c629ea942e9c513bd376266/media/introduccion/1.png" width="200"/>
+Figura 1.(a) Banda transportadoradelproceso de empaquetamientode productos (Tomada de Alcacia Technologies(2023).Disponible en: https://acaciatec.com/como-mejorar-etiquetado-productos-almacen/). 
 </p>
 
 <p align="center">
