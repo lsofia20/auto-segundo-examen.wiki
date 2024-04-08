@@ -4,5 +4,5 @@ Para diseñar este proyecto, fue crucial comprender el proceso en detalle, lo qu
 
 <div align="center">
   <img src="https://img.youtube.com/vi/1EQ9K8eXPlE/hqdefault.jpg" width="300"/>
-  <p>Figura 2. Etiquetamiento y codificación de las cajas. Tomada de <a href="https://www.youtube.com/watch?v=1EQ9K8eXPlE">Noega System, 2022.</a>.</p>
+  <p>Video 1. Proceso para transportar y etiquetar cajas con PLC. Tomada de <a href="https://www.youtube.com/watch?v=1EQ9K8eXPlE">Neheyler Mecatrónico, 2021</a>.</p>
 </div>
