@@ -16,7 +16,11 @@ Teniendo en cuenta lo anterior, exploramos otros tipos de líneas de etiquetado,
 
 <div align="center">
   <img src="https://img.youtube.com/vi/tdUS7Qt5Fpw/hqdefault.jpg" width="300"/>
-  <p>Video 3. Etiquetado alta produccion. Tomado de <a href="https://www.youtube.com/watch?v=tdUS7Qt5Fpw">EARIS - Packing & Sorting, 2022</a>.</p>
+  <p>Video 3. Etiquetado alta producción. Tomado de <a href="https://www.youtube.com/watch?v=tdUS7Qt5Fpw">EARIS - Packing & Sorting, 2022</a>.</p>
 </div>
 
 Con base a lo expuesto anteriormente, se buscara implementar un sistema en el cual la cinta transportadora funcione de manera continua, sin detenerse en ningún momento. En algún punto de esta cinta, se ubicará un sensor encargado de detectar cuándo la caja se encuentra próxima al rodillo. En ese momento, un servomotor entrará en acción. Al activarse, el papel que sostiene las etiquetas en el rollo se desplazará, exponiendo la etiqueta. La caja pasará y, gracias a su fuerza, la etiqueta se adherirá a ella. Posteriormente, una brocha ejercerá presión sobre la etiqueta para asegurar una fijación adecuada. Con este procedimiento, se concluye el proceso.
+
+# Diseño de la solución
+
+Hola
