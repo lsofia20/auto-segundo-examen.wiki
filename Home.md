@@ -24,5 +24,4 @@ El propósito de este proyecto es automatizar los procedimientos en la empresa L
   <p>Figura 2. Etiquetamiento y codificación de las cajas. Tomada de <a href="https://www.noegasystems.com/blog/logistica/etiquetado-y-codificacion-de-las-mercancias-en-el-almacen">Noega System, 2022.</a>.</p>
 </div>
 
-
 Teniendo en cuenta lo anterior, el enfoque del proyecto se centra en automatizar el proceso desde que la caja llega a la cinta transportadora hasta que sale con una etiqueta pegada en su parte superior. Se utilizará un prototipo rápido funcional que incluirá un microcontrolador Arduino Uno que actuara como un PLC, LEDs, servomotores, y una protoboard.
