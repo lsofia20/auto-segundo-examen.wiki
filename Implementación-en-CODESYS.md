@@ -31,5 +31,16 @@ Adicionalmente, se llevó a cabo la animación del movimiento de las cajas a lo 
   <p> Diagrama Codesys </p>
 </div>
 
+<div align="center">
+  <img src="https://img.youtube.com/vi/uKUnO041c1A/hqdefault.jpg" width="350"/>
+  <p>Video 3. Micro PLC ladder con Arduino UNO, Nano, Micro, Leonardo, Entradas Analógicas. Tomado de <a href="https://www.youtube.com/watch?v=uKUnO041c1A&t=256s">El Profe Zurco, 2023</a>.</p>
+</div>
 
-https://www.youtube.com/watch?v=-TlP7TbcZZ8
+Para comprender cómo realizar animaciones en CODESYS, se consultó el siguiente video como recurso de aprendizaje.
+
+<div align="center">
+  <img src="https://img.youtube.com/vi/-TlP7TbcZZ8/hqdefault.jpg" width="350"/>
+  <p>Video 3. Banda (visualización con movimiento)- CoDeSys V2.3. Tomado de <a href="https://www.youtube.com/watch?v=-TlP7TbcZZ8">Noe Estrada, 2021</a>.</p>
+</div>
+
+
