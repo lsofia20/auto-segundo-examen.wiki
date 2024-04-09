@@ -53,29 +53,29 @@ Como se puede observar, al presionar el botón de inicio y no estar oprimido el 
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%201.png" width="550"/>
-  <p> Inicio del sistema.</p>
+  <p>Figura 4. Diagrama del inicio del sistema.</p>
 </div>
 
 
 En la siguiente fase, se procedió a verificar el correcto funcionamiento del sensor de luz. Para ello, se ha implementó un bloque de comparación que define que el valor obtenido del sensor debe ser mayor que 0.
 
 <div align="center">
-  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%202.png" width="550"/>
-  <p> Comprobación del sensor.</p>
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%202.png" width="
+  <p>Figura 5. Diagrama de la comprobación del sensor.</p>
 </div>
 
 Posteriormente, se llevó a cabo la verificación de si el sensor está tapado por una caja.
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%203.png" width="550"/>
-  <p> Comprobación del sistema tapado.</p>
+  <p>Figura 6. Diagrama de deteccion de la caja.</p>
 </div>
 
 Luego, al comprobar que el sensor esta conectado y esta siendo tapado se activa la variable del sensor.
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%204.png" width="550"/>
-  <p> Activación del sensor.</p>
+  <p>Figura 7. Diagrama de la activación del sensor.</p>
 </div>
 
 
@@ -83,16 +83,12 @@ Además, se especifica que cuando la variable auxiliar_inicio está activa, es d
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%205.png" width="550"/>
-  <p> Activación de motor de cinta transportadora.</p>
+  <p>Figura 8. Diagrama de la activación de motor de cinta transportadora.</p>
 </div>
 
 Finalmente, se hace referencia a la situación en la que se establece que si el sistema está activo y el sensor se activa, entonces se pone en marcha el motor del rodillo durante un período de tiempo determinado.
 
-
-
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%206.png" width="550"/>
-  <p> Activación de motor del rodillo.</p>
+  <p>Figura 9. Diagrama de la activación de motor del rodillo.</p>
 </div>
-
-
