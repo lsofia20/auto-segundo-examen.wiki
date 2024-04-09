@@ -10,7 +10,7 @@ Para la construcción del prototipo funcional, se procedió a adquirir diversos 
 Este proyecto fue concebido con la premisa de desarrollarlo como un sistema modular, lo que implica que cualquier componente susceptible de modificarse o repararse pueda separarse del prototipo de manera sencilla sin comprometer su integridad. Para lograr este propósito, se empleó una amplia variedad de elementos de fijación, tales como tornillos, clavos, tuercas y cauchos, que facilitan el desmontaje y el reensamblaje de las partes involucradas en el sistema.
 
 <div align="center">
-  <img src="hhttps://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG-20240408-WA0022.jpg" width="500"/>
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG_20240407_140202626.jpg" width="500"/>
+  <img src="hhttps://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG-20240408-WA0022.jpg" width="500"/>
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG-20240408-WA0019.jpg" width="500"/>
 </div>
