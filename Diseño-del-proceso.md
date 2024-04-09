@@ -35,3 +35,13 @@ Una vez comprendimos el funcionamiento de estos sistemas, diseñamos esquemas pa
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/a3a85ada6ffb13b663a4433a8bc93ae2404a9bf1/media/dise%C3%B1o/1.png" width="350"/>
   <p>Figura 3. Boceto inicial del diseño para el prototipo funcional.</p>
 </div>
+
+A partir del diseño, se identificaron las variables del proceso y se organizaron en una tabla para su posterior implementación tanto en la simulación como en el prototipo.
+
+Nombre | Clase | Tipo | Descripción
+-- | -- | -- | --
+boton_inicio | Entrada | BOOL | Botón de inicio del proceso
+boton_parada | Entrada | BOOL | Botón de parada de emergencia
+sensor_caja | Entrada | BOOL | Sensor de detección de cajas
+motor_cinta | Salida | BOOL | Motor de la cinta transportadora
+motor_rodillo | Salida | BOOL | Motor del rodillo que enrolla el papel de la cinta
