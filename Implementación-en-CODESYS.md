@@ -1,1 +1,1 @@
-Para implementar la solución en CODESYS, inicialmente, se implementó el diagrama Ladder del sistema completo, asignándole las variables correspondientes. Además, se agregaron algunas variables para la animación del HMI.
+Para llevar a cabo la implementación de la solución en CODESYS, en primer lugar, se procedió a implementar el diagrama Ladder del sistema completo, asignando las variables correspondientes. Asimismo, se incluyeron variables adicionales para la animación del HMI.
