@@ -15,4 +15,3 @@ La información proviene del Video 3, el cual ofrece una explicación más detal
   <img src="https://img.youtube.com/vi/uKUnO041c1A/hqdefault.jpg" width="350"/>
   <p>Video 3. Micro PLC ladder con Arduino UNO, Nano, Micro, Leonardo, Entradas Analógicas. Tomado de <a href="https://www.youtube.com/watch?v=uKUnO041c1A&t=256s">El Profe Zurco, 2023</a>.</p>
 </div>
-
