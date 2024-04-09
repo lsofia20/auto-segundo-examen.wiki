@@ -36,12 +36,12 @@ Una vez comprendimos el funcionamiento de estos sistemas, diseñamos esquemas pa
   <p>Figura 3. Boceto inicial del diseño para el prototipo funcional.</p>
 </div>
 
-A partir del diseño, se identificaron las variables del proceso y se organizaron en una tabla para su posterior implementación tanto en la simulación como en el prototipo.
+A partir del diseño, se han identificado las variables del proceso, las cuales se han organizado en una tabla para su posterior implementación tanto en la simulación como en el prototipo. Como se puede apreciar en la tabla, una de nuestras entradas es un valor numérico, ya que el sensor a utilizar proporcionará una salida analógica. Esta salida se utilizará para determinar qué valor de salida indica que la caja está siendo detectada por el sensor.
 
 Nombre | Clase | Tipo | Descripción
 -- | -- | -- | --
 boton_inicio | Entrada | BOOL | Botón de inicio del proceso
 boton_parada | Entrada | BOOL | Botón de parada de emergencia
-sensor_caja | Entrada | BOOL | Sensor de detección de cajas
+sensor_caja | Entrada | INT | Sensor de detección de cajas
 motor_cinta | Salida | BOOL | Motor de la cinta transportadora
 motor_rodillo | Salida | BOOL | Motor del rodillo que enrolla el papel de la cinta
