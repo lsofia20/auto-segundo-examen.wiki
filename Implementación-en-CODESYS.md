@@ -1,4 +1,4 @@
-Para llevar a cabo la implementación de la solución en CODESYS, en primer lugar, se procedió a implementar el diagrama Ladder del sistema completo, asignando las variables correspondientes. Asimismo, se incluyeron variables adicionales para la animación del HMI. A continuación se puedes ver la implementación del diagrama y las variables adicionales para el HMI
+Para llevar a cabo la implementación de la solución en CODESYS, en primer lugar, se procedió a implementar el diagrama Ladder del sistema completo, asignando las variables correspondientes. Asimismo, se incluyeron variables adicionales para la animación del HMI. A continuación se puede ver la implementación del diagrama y las variables adicionales para el HMI.
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/codesys%20diagrama.png" width="550"/>
