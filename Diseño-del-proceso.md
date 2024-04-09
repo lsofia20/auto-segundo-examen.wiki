@@ -56,11 +56,10 @@ Como se puede observar, al presionar el botón de inicio y no estar oprimido el 
   <p>Figura 4. Diagrama del inicio del sistema.</p>
 </div>
 
-
 En la siguiente fase, se procedió a verificar el correcto funcionamiento del sensor de luz. Para ello, se ha implementó un bloque de comparación que define que el valor obtenido del sensor debe ser mayor que 0.
 
 <div align="center">
-  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%202.png" width="
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/f8616a53c4bee71b0bb3fd28c80dfa1b843375f6/codesys/media/Diagrama%20parte%202.png" width="550"/>
   <p>Figura 5. Diagrama de la comprobación del sensor.</p>
 </div>
 
