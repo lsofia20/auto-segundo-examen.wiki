@@ -45,3 +45,7 @@ boton_parada | Entrada | BOOL | Botón de parada de emergencia
 sensor_caja | Entrada | INT | Sensor de detección de cajas
 motor_cinta | Salida | BOOL | Motor de la cinta transportadora
 motor_rodillo | Salida | BOOL | Motor del rodillo que enrolla el papel de la cinta
+
+## Diseño del diagrama
+
+Hola
