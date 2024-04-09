@@ -16,8 +16,9 @@ Para llevar a cabo la implementación de la solución en CODESYS, en primer luga
   <p> Diagrama Codesys </p>
 </div>
 
+
 <div align="center">
-  <img src="hhttps://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/codesys%20diagrama%204.png" width="550"/>
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/2d537d0b4a9b46a7f9f1ae04d84965136e765721/media/codesys%20diagrama%204.png" width="550"/>
   <p> Diagrama Codesys </p>
 </div>
 
@@ -27,7 +28,7 @@ Además, se procedió a configurar el HMI para simular el sistema de etiquetado.
 Adicionalmente, se llevó a cabo la animación del movimiento de las cajas a lo largo de la cinta transportadora. Esta animación no solo añade un aspecto visual dinámico al HMI, sino que también facilita la comprensión del flujo de trabajo del sistema de etiquetado.
 
 <div align="center">
-  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/2d537d0b4a9b46a7f9f1ae04d84965136e765721/media/codesys%20diagrama%204.png" width="550"/>
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/2d537d0b4a9b46a7f9f1ae04d84965136e765721/media/HMI_codesys.png" width="550"/>
   <p> Diagrama Codesys </p>
 </div>
 
