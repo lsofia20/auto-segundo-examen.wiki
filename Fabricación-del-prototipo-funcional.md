@@ -28,3 +28,17 @@ Además, inicialmente contemplábamos simplemente deslizar los papeles sobre una
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG_20240407_130907800.jpg" width="500"/>
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/20240407_134247.jpg" width="500"/>
 </div>
+
+Al final, nos enfrentamos a otro problema: la Arduino Uno no proporcionaba el amperaje suficiente para impulsar los motores según nuestras necesidades. Para resolver esta limitación, recurrimos al uso de un Driver Dual L298N, el cual nos permitió controlar dos motores DC paso a paso bipolar con una corriente de salida máxima de hasta 2.2 A. Esta solución la encontramos gracias al Video 5.
+
+<div align="center">
+  <img src="https://img.youtube.com/vi/0bxqxp9EkVI/hqdefault.jpg" width="350"/>
+  <p>Video 5. Como usar el driver controlador de motores L298N. Tomado de <a href="https://www.youtube.com/watch?v=0bxqxp9EkVI">Neheyler Mecatrónico, 2021</a>.</p>
+</div>
+
+Sin embargo, la tarjeta que adquirimos presentaba fallos. Tras realizar múltiples pruebas con los motores y LEDs, concluimos que estaba defectuosa. Dado que no disponíamos de tiempo para obtener una nueva, decidimos que lo mejor sería dejar la maqueta funcionando mediante botones accionados manualmente para demostrar su funcionamiento en la presentación.
+
+<div align="center">
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/2d537d0b4a9b46a7f9f1ae04d84965136e765721/media/prototipo/IMG-20240407-WA0020.jpg" width="500"/>
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/2d537d0b4a9b46a7f9f1ae04d84965136e765721/media/prototipo/20240407_224027.jpg" width="500"/>
+</div>
