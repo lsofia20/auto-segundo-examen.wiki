@@ -12,7 +12,7 @@ Dado que la entrada analógica disponible está definida como tipo WORD, lo que 
 La información proviene del Video 3, el cual ofrece una explicación más detallada sobre el funcionamiento de las salidas analógicas en OpenPLC.
 
 <div align="center">
-  <img src="https://img.youtube.com/vi/1EQ9K8eXPlE/hqdefault.jpg" width="350"/>
+  <img src="https://img.youtube.com/vi/uKUnO041c1A/hqdefault.jpg" width="350"/>
   <p>Video 3. Micro PLC ladder con Arduino UNO, Nano, Micro, Leonardo, Entradas Analógicas. Tomado de <a href="https://www.youtube.com/watch?v=uKUnO041c1A&t=256s">El Profe Zurco, 2023</a>.</p>
 </div>
 
