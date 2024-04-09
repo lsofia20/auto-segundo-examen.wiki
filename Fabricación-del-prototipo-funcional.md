@@ -11,6 +11,11 @@ Este proyecto fue concebido con la premisa de desarrollarlo como un sistema modu
 
 <div align="center">
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG_20240407_140202626.jpg" width="500"/>
-  <img src="hhttps://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG-20240408-WA0022.jpg" width="500"/>
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG-20240407-WA0033.jpg" width="500"/>
+</div>
+
+
+<div align="center">
+  <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG_20240407_140202626.jpg" width="500"/>
   <img src="https://github.com/lsofia20/auto-segundo-examen/blob/36d040088de770cc644b38278b2745d6d05f5eae/media/prototipo/IMG-20240407-WA0033.jpg" width="500"/>
 </div>
